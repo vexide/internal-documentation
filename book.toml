@@ -11,3 +11,6 @@ fold = { enable = true, level = 2 }
 cname = "internals.vexide.dev"
 site-url = "/"
 mathjax-support = true
+
+[output.html.redirect]
+"/technical/debugger.html" = "https://v5gdb.vexide.dev/reference/internals"

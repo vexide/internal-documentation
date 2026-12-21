@@ -6,7 +6,6 @@
 - [Technical Implementations](./technical/README.md)
     - [Startup](./technical/startup.md)
     - [Critical Section](./technical/critical-section.md)
-    - [Debugger](./technical/debugger.md)
     - [VEX V5 Environment](./technical/environment.md)
 - [VEX SDK](./sdk/README.md)
     - [Display API](./sdk/display.md)
